@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Dashboard · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Teacher Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link active">📊 Dashboard</a>
+        <a href="students.html" class="nav-link">👥 Students</a>
+        <a href="content.html" class="nav-link">📄 Manage Content</a>
+        <a href="profile.html" class="nav-link">👤 Profile</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div class="between">
+        <div>
+          <h2 class="page-title">Teacher Dashboard</h2>
+          <p class="muted">Monitor student progress and manage course content</p>
+        </div>
+        <a href="content.html" class="btn">＋ Add Content</a>
+      </div>
+
+      <div class="grid-4">
+        <div class="card card-body stat"><div><p class="small muted">Total Students</p><p class="stat-value">156</p></div><div class="icon-box g-blue">👥</div></div>
+        <div class="card card-body stat"><div><p class="small muted">Avg. Progress</p><p class="stat-value">73%</p></div><div class="icon-box g-green">📈</div></div>
+        <div class="card card-body stat"><div><p class="small muted">Active Courses</p><p class="stat-value">24</p></div><div class="icon-box g-purple">📘</div></div>
+        <div class="card card-body stat"><div><p class="small muted">Tests Created</p><p class="stat-value">48</p></div><div class="icon-box g-orange">🎯</div></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Recent Student Activity</h3>
+            <p class="card-desc">Latest progress updates from your students</p>
+          </div>
+          <div class="card-body stack">
+            <div class="item"><div class="row"><div class="avatar grad">JD</div><div><p class="bold">John Doe</p><p class="small muted">Cloud Computing</p></div></div><div style="text-align:right"><p class="bold text-success">92%</p><p class="small muted">85% complete</p></div></div>
+            <div class="item"><div class="row"><div class="avatar grad">JS</div><div><p class="bold">Jane Smith</p><p class="small muted">AI &amp; ML</p></div></div><div style="text-align:right"><p class="bold text-success">88%</p><p class="small muted">78% complete</p></div></div>
+            <div class="item"><div class="row"><div class="avatar grad">MJ</div><div><p class="bold">Mike Johnson</p><p class="small muted">Full Stack</p></div></div><div style="text-align:right"><p class="bold text-success">95%</p><p class="small muted">92% complete</p></div></div>
+            <div class="item"><div class="row"><div class="avatar grad">SW</div><div><p class="bold">Sarah Williams</p><p class="small muted">DevOps</p></div></div><div style="text-align:right"><p class="bold text-success">87%</p><p class="small muted">75% complete</p></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Top Performers</h3>
+            <p class="card-desc">Students with highest scores this month</p>
+          </div>
+          <div class="card-body stack">
+            <div class="item"><div class="avatar rank-1">1</div><div class="grow"><p class="bold">Alex Chen</p><p class="small muted">12 courses completed</p></div><span class="badge badge-secondary">98%</span></div>
+            <div class="item"><div class="avatar rank-2">2</div><div class="grow"><p class="bold">Emma Davis</p><p class="small muted">10 courses completed</p></div><span class="badge badge-secondary">96%</span></div>
+            <div class="item"><div class="avatar rank-3">3</div><div class="grow"><p class="bold">Ryan Kumar</p><p class="small muted">11 courses completed</p></div><span class="badge badge-secondary">94%</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Quick Actions</h3>
+          <p class="card-desc">Manage your teaching activities</p>
+        </div>
+        <div class="card-body grid-4">
+          <a href="content.html" class="btn btn-outline action-btn"><span>📄</span><span>Add Resources</span></a>
+          <a href="content.html" class="btn btn-outline action-btn"><span>🎯</span><span>Create Test</span></a>
+          <a href="students.html" class="btn btn-outline action-btn"><span>🏅</span><span>View Reports</span></a>
+          <a href="students.html" class="btn btn-outline action-btn"><span>👥</span><span>Manage Students</span></a>
+        </div>
+      </div>
+    </div></main>
+  </div>
+</body>
+</html>

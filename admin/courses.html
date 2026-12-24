@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Management · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Admin Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+        <a href="users.html" class="nav-link">👥 Users</a>
+        <a href="courses.html" class="nav-link active">📘 Courses</a>
+        <a href="settings.html" class="nav-link">⚙️ Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div class="between">
+        <div>
+          <h2 class="page-title">Course Management</h2>
+          <p class="muted">Manage all courses and domains</p>
+        </div>
+        <a href="#add-course" class="btn">＋ Add Course</a>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="card-header between"><div class="row"><div class="icon-box g-primary">📘</div><div><h3 class="card-title">Cloud Computing Fundamentals</h3><div class="row small muted" style="margin-top:.25rem"><span class="badge badge-outline">Cloud</span>8 weeks</div></div></div><span class="badge">Active</span></div>
+          <div class="card-body between"><span class="small muted">👥 45 students enrolled</span><div class="row"><a href="#add-course" class="btn btn-outline btn-sm">✏️ Edit</a><a href="#" class="btn btn-outline btn-sm">🗑️ Delete</a></div></div>
+        </div>
+        <div class="card">
+          <div class="card-header between"><div class="row"><div class="icon-box g-primary">📘</div><div><h3 class="card-title">Machine Learning Basics</h3><div class="row small muted" style="margin-top:.25rem"><span class="badge badge-outline">AI &amp; ML</span>10 weeks</div></div></div><span class="badge">Active</span></div>
+          <div class="card-body between"><span class="small muted">👥 38 students enrolled</span><div class="row"><a href="#add-course" class="btn btn-outline btn-sm">✏️ Edit</a><a href="#" class="btn btn-outline btn-sm">🗑️ Delete</a></div></div>
+        </div>
+        <div class="card">
+          <div class="card-header between"><div class="row"><div class="icon-box g-primary">📘</div><div><h3 class="card-title">DevOps Essentials</h3><div class="row small muted" style="margin-top:.25rem"><span class="badge badge-outline">DevOps</span>6 weeks</div></div></div><span class="badge">Active</span></div>
+          <div class="card-body between"><span class="small muted">👥 52 students enrolled</span><div class="row"><a href="#add-course" class="btn btn-outline btn-sm">✏️ Edit</a><a href="#" class="btn btn-outline btn-sm">🗑️ Delete</a></div></div>
+        </div>
+        <div class="card">
+          <div class="card-header between"><div class="row"><div class="icon-box g-primary">📘</div><div><h3 class="card-title">Full Stack Development</h3><div class="row small muted" style="margin-top:.25rem"><span class="badge badge-outline">Full Stack</span>12 weeks</div></div></div><span class="badge">Active</span></div>
+          <div class="card-body between"><span class="small muted">👥 67 students enrolled</span><div class="row"><a href="#add-course" class="btn btn-outline btn-sm">✏️ Edit</a><a href="#" class="btn btn-outline btn-sm">🗑️ Delete</a></div></div>
+        </div>
+      </div>
+    </div></main>
+  </div>
+
+  <div id="add-course" class="modal">
+    <a href="#" class="modal-close" aria-label="Close"></a>
+    <div class="card">
+      <div class="card-header"><h2 class="card-title">Add / Edit Course</h2><p class="card-desc">Course details</p></div>
+      <form class="card-body stack" action="#">
+        <div class="field"><label for="c-title">Course Title</label><input class="input" id="c-title" required></div>
+        <div class="field"><label for="c-domain">Domain</label><select class="input" id="c-domain"><option>Cloud</option><option>AI &amp; ML</option><option>DevOps</option><option>Full Stack</option></select></div>
+        <div class="field"><label for="c-duration">Duration</label><input class="input" id="c-duration" placeholder="8 weeks"></div>
+        <div class="field"><label for="c-desc">Description</label><textarea class="input" id="c-desc"></textarea></div>
+        <div class="row"><button class="btn">Save Course</button><a href="#" class="btn btn-outline">Cancel</a></div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>System Settings · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Super Admin Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+        <a href="users.html" class="nav-link">👥 All Users</a>
+        <a href="settings.html" class="nav-link active">⚙️ System Settings</a>
+        <a href="logs.html" class="nav-link">📄 Logs</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div>
+        <h2 class="page-title">⚙️ System Settings</h2>
+        <p class="muted">Configure system-wide settings</p>
+      </div>
+
+      <div class="grid" style="gap:1.5rem">
+        <form class="card" action="#">
+          <div class="card-header"><h3 class="card-title">🖥️ Server Configuration</h3><p class="card-desc">Manage server and infrastructure settings</p></div>
+          <div class="card-body stack">
+            <div class="field"><label for="serverUrl">Server URL</label><input class="input" id="serverUrl" value="https://api.skillforge.edu"></div>
+            <div class="grid-2" style="gap:1rem">
+              <div class="field"><label for="maxConnections">Max Connections</label><input class="input" id="maxConnections" type="number" value="1000"></div>
+              <div class="field"><label for="timeout">Request Timeout (ms)</label><input class="input" id="timeout" type="number" value="30000"></div>
+            </div>
+            <div class="between"><div><p class="label">Enable Load Balancing</p><p class="small muted">Distribute load across multiple servers</p></div><label class="switch"><input type="checkbox" checked aria-label="Enable Load Balancing"><span></span></label></div>
+            <div><button class="btn">Save Server Settings</button></div>
+          </div>
+        </form>
+
+        <form class="card" action="#">
+          <div class="card-header"><h3 class="card-title">🗄️ Database Configuration</h3><p class="card-desc">Configure database settings and optimization</p></div>
+          <div class="card-body stack">
+            <div class="field"><label for="dbHost">Database Host</label><input class="input" id="dbHost" value="db.skillforge.edu"></div>
+            <div class="grid-2" style="gap:1rem">
+              <div class="field"><label for="dbPort">Port</label><input class="input" id="dbPort" value="5432"></div>
+              <div class="field"><label for="dbName">Database Name</label><input class="input" id="dbName" value="skillforge_prod"></div>
+            </div>
+            <hr class="sep">
+            <div class="between"><div><p class="label">Auto Backup</p><p class="small muted">Automatically backup database daily</p></div><label class="switch"><input type="checkbox" checked aria-label="Auto Backup"><span></span></label></div>
+            <div class="between"><div><p class="label">Query Optimization</p><p class="small muted">Enable automatic query optimization</p></div><label class="switch"><input type="checkbox" checked aria-label="Query Optimization"><span></span></label></div>
+            <div><button class="btn">Save Database Settings</button></div>
+          </div>
+        </form>
+
+        <form class="card" action="#">
+          <div class="card-header"><h3 class="card-title">🛡️ Security Settings</h3><p class="card-desc">Configure security and authentication</p></div>
+          <div class="card-body">
+            <div class="between"><div><p class="label">Two-Factor Authentication</p><p class="small muted">Require 2FA for all admin users</p></div><label class="switch"><input type="checkbox" checked aria-label="Two-Factor Authentication"><span></span></label></div>
+            <hr class="sep">
+            <div class="between"><div><p class="label">Password Expiry</p><p class="small muted">Force password change every 90 days</p></div><label class="switch"><input type="checkbox" aria-label="Password Expiry"><span></span></label></div>
+            <hr class="sep">
+            <div class="between"><div><p class="label">Session Timeout</p><p class="small muted">Auto logout after 30 minutes of inactivity</p></div><label class="switch"><input type="checkbox" checked aria-label="Session Timeout"><span></span></label></div>
+            <div style="margin-top:1rem"><button class="btn">Save Security Settings</button></div>
+          </div>
+        </form>
+
+        <form class="card" action="#">
+          <div class="card-header"><h3 class="card-title">⚡ Performance &amp; Optimization</h3><p class="card-desc">Configure caching and performance settings</p></div>
+          <div class="card-body">
+            <div class="between"><div><p class="label">Enable Caching</p><p class="small muted">Cache frequently accessed data</p></div><label class="switch"><input type="checkbox" checked aria-label="Enable Caching"><span></span></label></div>
+            <hr class="sep">
+            <div class="between"><div><p class="label">CDN Integration</p><p class="small muted">Serve static assets via CDN</p></div><label class="switch"><input type="checkbox" checked aria-label="CDN Integration"><span></span></label></div>
+            <hr class="sep">
+            <div class="between"><div><p class="label">Compression</p><p class="small muted">Enable gzip compression for responses</p></div><label class="switch"><input type="checkbox" checked aria-label="Compression"><span></span></label></div>
+            <div style="margin-top:1rem"><button class="btn">Save Performance Settings</button></div>
+          </div>
+        </form>
+      </div>
+    </div></main>
+  </div>
+</body>
+</html>

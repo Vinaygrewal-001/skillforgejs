@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Admin Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+        <a href="users.html" class="nav-link">👥 Users</a>
+        <a href="courses.html" class="nav-link">📘 Courses</a>
+        <a href="settings.html" class="nav-link active">⚙️ Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div>
+        <h2 class="page-title">⚙️ Settings</h2>
+        <p class="muted">Configure platform settings</p>
+      </div>
+
+      <div class="grid" style="gap:1.5rem">
+        <form class="card" action="#">
+          <div class="card-header"><h3 class="card-title">🔔 Notifications</h3><p class="card-desc">Manage notification preferences</p></div>
+          <div class="card-body">
+            <div class="between"><div><p class="label">Email Notifications</p><p class="small muted">Receive email updates about important events</p></div><label class="switch"><input type="checkbox" checked aria-label="Email Notifications"><span></span></label></div>
+            <hr class="sep">
+            <div class="between"><div><p class="label">Student Progress Alerts</p><p class="small muted">Get notified about student performance</p></div><label class="switch"><input type="checkbox" checked aria-label="Student Progress Alerts"><span></span></label></div>
+            <hr class="sep">
+            <div class="between"><div><p class="label">System Updates</p><p class="small muted">Receive notifications about system updates</p></div><label class="switch"><input type="checkbox" aria-label="System Updates"><span></span></label></div>
+          </div>
+        </form>
+
+        <form class="card" action="#">
+          <div class="card-header"><h3 class="card-title">🔒 Security</h3><p class="card-desc">Manage security settings</p></div>
+          <div class="card-body stack">
+            <div class="field"><label for="currentPassword">Current Password</label><input class="input" id="currentPassword" type="password"></div>
+            <div class="field"><label for="newPassword">New Password</label><input class="input" id="newPassword" type="password"></div>
+            <div class="field"><label for="confirmPassword">Confirm New Password</label><input class="input" id="confirmPassword" type="password"></div>
+            <div><button class="btn">Update Password</button></div>
+          </div>
+        </form>
+
+        <form class="card" action="#">
+          <div class="card-header"><h3 class="card-title">✉️ Email Configuration</h3><p class="card-desc">Configure email settings for the platform</p></div>
+          <div class="card-body stack">
+            <div class="field"><label for="smtpHost">SMTP Host</label><input class="input" id="smtpHost" placeholder="smtp.example.com"></div>
+            <div class="grid-2" style="gap:1rem">
+              <div class="field"><label for="smtpPort">SMTP Port</label><input class="input" id="smtpPort" placeholder="587"></div>
+              <div class="field"><label for="smtpUser">SMTP Username</label><input class="input" id="smtpUser" placeholder="user@example.com"></div>
+            </div>
+            <div><button class="btn">Save Email Settings</button></div>
+          </div>
+        </form>
+
+        <div class="card">
+          <div class="card-header"><h3 class="card-title">🗄️ Data Management</h3><p class="card-desc">Manage platform data and backups</p></div>
+          <div class="card-body stack">
+            <div class="item"><div><p class="bold">Backup Database</p><p class="small muted">Create a backup of all data</p></div><a href="#" class="btn btn-outline">Create Backup</a></div>
+            <div class="item"><div><p class="bold">Export Data</p><p class="small muted">Export all platform data as CSV</p></div><a href="#" class="btn btn-outline">Export</a></div>
+          </div>
+        </div>
+      </div>
+    </div></main>
+  </div>
+</body>
+</html>

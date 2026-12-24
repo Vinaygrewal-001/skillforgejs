@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Content · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Teacher Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+        <a href="students.html" class="nav-link">👥 Students</a>
+        <a href="content.html" class="nav-link active">📄 Manage Content</a>
+        <a href="profile.html" class="nav-link">👤 Profile</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div>
+        <h2 class="page-title">Manage Content</h2>
+        <p class="muted">Create and manage learning materials</p>
+      </div>
+
+      <div class="tabs">
+        <input type="radio" name="content" id="tab-roadmaps" checked>
+        <input type="radio" name="content" id="tab-resources">
+        <input type="radio" name="content" id="tab-tests">
+        <div class="tab-list">
+          <label for="tab-roadmaps">Roadmaps</label>
+          <label for="tab-resources">Resources</label>
+          <label for="tab-tests">Tests</label>
+        </div>
+
+        <section class="tab-panel card">
+          <div class="card-header between">
+            <div><h3 class="card-title">🗺️ Learning Roadmaps</h3><p class="card-desc">Create structured learning paths</p></div>
+            <a href="#add-item" class="btn">＋ Add Roadmap</a>
+          </div>
+          <div class="card-body stack">
+            <div class="item"><div><p class="bold">Cloud Computing Path</p><div class="row" style="margin-top:.25rem"><span class="badge badge-outline">Cloud</span><span class="small muted">12 items</span></div></div><div class="row"><a href="#add-item" class="btn btn-outline btn-sm">✏️</a><a href="#" class="btn btn-outline btn-sm">🗑️</a></div></div>
+            <div class="item"><div><p class="bold">AI &amp; ML Journey</p><div class="row" style="margin-top:.25rem"><span class="badge badge-outline">AI &amp; ML</span><span class="small muted">15 items</span></div></div><div class="row"><a href="#add-item" class="btn btn-outline btn-sm">✏️</a><a href="#" class="btn btn-outline btn-sm">🗑️</a></div></div>
+            <div class="item"><div><p class="bold">DevOps Pipeline</p><div class="row" style="margin-top:.25rem"><span class="badge badge-outline">DevOps</span><span class="small muted">10 items</span></div></div><div class="row"><a href="#add-item" class="btn btn-outline btn-sm">✏️</a><a href="#" class="btn btn-outline btn-sm">🗑️</a></div></div>
+          </div>
+        </section>
+
+        <section class="tab-panel card">
+          <div class="card-header between">
+            <div><h3 class="card-title">🎬 Learning Resources</h3><p class="card-desc">Videos, notes, and study materials</p></div>
+            <a href="#add-item" class="btn">＋ Add Resource</a>
+          </div>
+          <div class="card-body stack">
+            <div class="item"><div class="row"><span>🎬</span><div><p class="bold">Introduction to AWS</p><div class="row" style="margin-top:.25rem"><span class="badge badge-outline">Cloud</span><span class="small muted">45 min</span></div></div></div><div class="row"><a href="#add-item" class="btn btn-outline btn-sm">✏️</a><a href="#" class="btn btn-outline btn-sm">🗑️</a></div></div>
+            <div class="item"><div class="row"><span>📄</span><div><p class="bold">Python for ML</p><div class="row" style="margin-top:.25rem"><span class="badge badge-outline">AI &amp; ML</span><span class="small muted">120 pages</span></div></div></div><div class="row"><a href="#add-item" class="btn btn-outline btn-sm">✏️</a><a href="#" class="btn btn-outline btn-sm">🗑️</a></div></div>
+            <div class="item"><div class="row"><span>🎬</span><div><p class="bold">Docker Basics</p><div class="row" style="margin-top:.25rem"><span class="badge badge-outline">DevOps</span><span class="small muted">30 min</span></div></div></div><div class="row"><a href="#add-item" class="btn btn-outline btn-sm">✏️</a><a href="#" class="btn btn-outline btn-sm">🗑️</a></div></div>
+          </div>
+        </section>
+
+        <section class="tab-panel card">
+          <div class="card-header between">
+            <div><h3 class="card-title">📝 Assessments &amp; Tests</h3><p class="card-desc">Create and manage tests</p></div>
+            <a href="#add-item" class="btn">＋ Add Test</a>
+          </div>
+          <div class="card-body stack">
+            <div class="item"><div><p class="bold">Cloud Fundamentals Quiz</p><div class="row" style="margin-top:.25rem"><span class="badge badge-outline">Cloud</span><span class="badge badge-secondary">Easy</span><span class="small muted">20 questions</span></div></div><div class="row"><a href="#add-item" class="btn btn-outline btn-sm">✏️</a><a href="#" class="btn btn-outline btn-sm">🗑️</a></div></div>
+            <div class="item"><div><p class="bold">ML Algorithms Test</p><div class="row" style="margin-top:.25rem"><span class="badge badge-outline">AI &amp; ML</span><span class="badge badge-secondary">Hard</span><span class="small muted">30 questions</span></div></div><div class="row"><a href="#add-item" class="btn btn-outline btn-sm">✏️</a><a href="#" class="btn btn-outline btn-sm">🗑️</a></div></div>
+            <div class="item"><div><p class="bold">CI/CD Pipeline Assessment</p><div class="row" style="margin-top:.25rem"><span class="badge badge-outline">DevOps</span><span class="badge badge-secondary">Medium</span><span class="small muted">25 questions</span></div></div><div class="row"><a href="#add-item" class="btn btn-outline btn-sm">✏️</a><a href="#" class="btn btn-outline btn-sm">🗑️</a></div></div>
+          </div>
+        </section>
+      </div>
+    </div></main>
+  </div>
+
+  <div id="add-item" class="modal">
+    <a href="#" class="modal-close" aria-label="Close"></a>
+    <div class="card">
+      <div class="card-header"><h2 class="card-title">Add / Edit Content</h2><p class="card-desc">Roadmap, resource, or test details</p></div>
+      <form class="card-body stack" action="#">
+        <div class="field"><label for="i-title">Title</label><input class="input" id="i-title" required></div>
+        <div class="field">
+          <label for="i-type">Type</label>
+          <select class="input" id="i-type"><option>Roadmap</option><option>Video</option><option>Document</option><option>Test</option></select>
+        </div>
+        <div class="field">
+          <label for="i-domain">Domain</label>
+          <select class="input" id="i-domain"><option>Cloud</option><option>AI &amp; ML</option><option>DevOps</option><option>Full Stack</option></select>
+        </div>
+        <div class="field"><label for="i-desc">Description</label><textarea class="input" id="i-desc"></textarea></div>
+        <div class="row"><button class="btn">Save</button><a href="#" class="btn btn-outline">Cancel</a></div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

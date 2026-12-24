@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>System Logs · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Super Admin Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+        <a href="users.html" class="nav-link">👥 All Users</a>
+        <a href="settings.html" class="nav-link">⚙️ System Settings</a>
+        <a href="logs.html" class="nav-link active">📄 Logs</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div class="between">
+        <div>
+          <h2 class="page-title">📄 System Logs</h2>
+          <p class="muted">Monitor system activities and events</p>
+        </div>
+        <div class="row">
+          <a href="logs.html" class="btn btn-outline">🔄 Refresh</a>
+          <a href="#" class="btn btn-outline">⬇️ Export</a>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <input type="radio" name="logs" id="tab-system" checked>
+        <input type="radio" name="logs" id="tab-security">
+        <input type="radio" name="logs" id="tab-api">
+        <div class="tab-list">
+          <label for="tab-system">System Logs</label>
+          <label for="tab-security">Security Logs</label>
+          <label for="tab-api">API Logs</label>
+        </div>
+
+        <section class="tab-panel card">
+          <div class="card-header between">
+            <div><h3 class="card-title">System Events</h3><p class="card-desc">Application and system-level logs</p></div>
+            <form class="input-icon search" action="#"><span>🔍</span><input class="input" type="search" placeholder="Search logs..."></form>
+          </div>
+          <div class="card-body stack">
+            <div class="item compact"><div class="grow"><div class="row" style="margin-bottom:.25rem"><span class="badge">INFO</span><span class="tiny muted">BackupService</span></div><p class="small">System backup completed successfully</p></div><span class="tiny muted">2024-01-20 14:35:22</span></div>
+            <div class="item compact"><div class="grow"><div class="row" style="margin-bottom:.25rem"><span class="badge badge-outline">WARNING</span><span class="tiny muted">MonitorService</span></div><p class="small">High memory usage detected (85%)</p></div><span class="tiny muted">2024-01-20 14:30:15</span></div>
+            <div class="item compact"><div class="grow"><div class="row" style="margin-bottom:.25rem"><span class="badge badge-danger">ERROR</span><span class="tiny muted">DatabaseService</span></div><p class="small">Failed database connection attempt</p></div><span class="tiny muted">2024-01-20 14:25:08</span></div>
+            <div class="item compact"><div class="grow"><div class="row" style="margin-bottom:.25rem"><span class="badge">INFO</span><span class="tiny muted">AuthService</span></div><p class="small">User login successful</p></div><span class="tiny muted">2024-01-20 14:20:45</span></div>
+          </div>
+        </section>
+
+        <section class="tab-panel card">
+          <div class="card-header between">
+            <div><h3 class="card-title">Security Events</h3><p class="card-desc">Authentication and security-related logs</p></div>
+            <form class="input-icon search" action="#"><span>🔍</span><input class="input" type="search" placeholder="Search security logs..."></form>
+          </div>
+          <div class="card-body stack">
+            <div class="item compact"><div class="grow"><div class="row" style="margin-bottom:.25rem"><span class="small bold">Failed Login</span><span class="badge badge-danger">Blocked</span></div><p class="tiny muted">User: unknown@email.com</p><p class="tiny muted">IP: 192.168.1.100</p></div><span class="tiny muted">2024-01-20 14:32:10</span></div>
+            <div class="item compact"><div class="grow"><div class="row" style="margin-bottom:.25rem"><span class="small bold">Password Change</span><span class="badge">Success</span></div><p class="tiny muted">User: admin@school.edu</p><p class="tiny muted">IP: 192.168.1.50</p></div><span class="tiny muted">2024-01-20 14:28:45</span></div>
+            <div class="item compact"><div class="grow"><div class="row" style="margin-bottom:.25rem"><span class="small bold">Role Modified</span><span class="badge">Success</span></div><p class="tiny muted">User: superadmin@system.com</p><p class="tiny muted">IP: 192.168.1.10</p></div><span class="tiny muted">2024-01-20 14:15:22</span></div>
+          </div>
+        </section>
+
+        <section class="tab-panel card">
+          <div class="card-header between">
+            <div><h3 class="card-title">API Request Logs</h3><p class="card-desc">All API requests and responses</p></div>
+            <form class="input-icon search" action="#"><span>🔍</span><input class="input" type="search" placeholder="Search API logs..."></form>
+          </div>
+          <div class="card-body stack">
+            <div class="item compact"><div class="row grow"><span class="badge badge-outline">GET</span><span class="small mono">/api/users</span></div><div class="row"><span class="badge">200</span><span class="tiny muted">45ms</span><span class="tiny muted">2024-01-20 14:35:00</span></div></div>
+            <div class="item compact"><div class="row grow"><span class="badge badge-outline">POST</span><span class="small mono">/api/courses</span></div><div class="row"><span class="badge">201</span><span class="tiny muted">120ms</span><span class="tiny muted">2024-01-20 14:34:55</span></div></div>
+            <div class="item compact"><div class="row grow"><span class="badge badge-outline">POST</span><span class="small mono">/api/login</span></div><div class="row"><span class="badge badge-danger">401</span><span class="tiny muted">15ms</span><span class="tiny muted">2024-01-20 14:34:50</span></div></div>
+            <div class="item compact"><div class="row grow"><span class="badge badge-outline">GET</span><span class="small mono">/api/students</span></div><div class="row"><span class="badge">200</span><span class="tiny muted">60ms</span><span class="tiny muted">2024-01-20 14:34:45</span></div></div>
+          </div>
+        </section>
+      </div>
+    </div></main>
+  </div>
+</body>
+</html>

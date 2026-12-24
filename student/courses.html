@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Courses · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Student Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+        <a href="courses.html" class="nav-link active">📘 My Courses</a>
+        <a href="leaderboard.html" class="nav-link">🏆 Leaderboard</a>
+        <a href="profile.html" class="nav-link">👤 Profile</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div>
+        <h2 class="page-title">My Courses</h2>
+        <p class="muted">Track your learning progress</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="card-header between">
+            <div>
+              <h3 class="card-title">📘 Cloud Computing Fundamentals</h3>
+              <div class="row small muted" style="margin-top:.5rem">⏱ 8 weeks <span class="badge badge-secondary">Cloud</span></div>
+            </div>
+            <span class="badge badge-outline">In Progress</span>
+          </div>
+          <div class="card-body stack">
+            <div class="between small"><span class="muted">Progress</span><span class="bold">65%</span></div>
+            <div class="progress"><span style="width:65%"></span></div>
+            <div class="row"><a href="#course-1" class="btn grow">Continue Learning</a><a href="#course-1" class="btn btn-outline">View Details</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header between">
+            <div>
+              <h3 class="card-title">📘 Machine Learning Basics</h3>
+              <div class="row small muted" style="margin-top:.5rem">⏱ 10 weeks <span class="badge badge-secondary">AI &amp; ML</span></div>
+            </div>
+            <span class="badge badge-outline">In Progress</span>
+          </div>
+          <div class="card-body stack">
+            <div class="between small"><span class="muted">Progress</span><span class="bold">30%</span></div>
+            <div class="progress"><span style="width:30%"></span></div>
+            <div class="row"><a href="#course-2" class="btn grow">Continue Learning</a><a href="#course-2" class="btn btn-outline">View Details</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header between">
+            <div>
+              <h3 class="card-title">📘 DevOps Essentials</h3>
+              <div class="row small muted" style="margin-top:.5rem">⏱ 6 weeks <span class="badge">DevOps</span></div>
+            </div>
+            <span class="badge">Completed</span>
+          </div>
+          <div class="card-body stack">
+            <div class="between small"><span class="muted">Progress</span><span class="bold">100%</span></div>
+            <div class="progress"><span style="width:100%"></span></div>
+            <div class="row"><a href="#course-3" class="btn grow">Continue Learning</a><a href="#course-3" class="btn btn-outline">View Details</a></div>
+          </div>
+        </div>
+      </div>
+    </div></main>
+  </div>
+
+  <!-- Course detail modals (:target) -->
+  <div id="course-1" class="modal">
+    <a href="#" class="modal-close" aria-label="Close"></a>
+    <div class="card">
+      <div class="card-header"><h2 class="card-title">☁️ Cloud Computing Fundamentals</h2><p class="card-desc">Cloud · 8 weeks · 65% complete</p></div>
+      <div class="card-body stack">
+        <p>Learn the core concepts of cloud computing: virtualization, IaaS/PaaS/SaaS, and hands-on work with AWS services.</p>
+        <div class="progress"><span style="width:65%"></span></div>
+        <a href="#" class="btn btn-outline">Close</a>
+      </div>
+    </div>
+  </div>
+  <div id="course-2" class="modal">
+    <a href="#" class="modal-close" aria-label="Close"></a>
+    <div class="card">
+      <div class="card-header"><h2 class="card-title">🧠 Machine Learning Basics</h2><p class="card-desc">AI &amp; ML · 10 weeks · 30% complete</p></div>
+      <div class="card-body stack">
+        <p>An introduction to supervised and unsupervised learning, model evaluation, and Python tooling for ML.</p>
+        <div class="progress"><span style="width:30%"></span></div>
+        <a href="#" class="btn btn-outline">Close</a>
+      </div>
+    </div>
+  </div>
+  <div id="course-3" class="modal">
+    <a href="#" class="modal-close" aria-label="Close"></a>
+    <div class="card">
+      <div class="card-header"><h2 class="card-title">🧱 DevOps Essentials</h2><p class="card-desc">DevOps · 6 weeks · Completed</p></div>
+      <div class="card-body stack">
+        <p>CI/CD pipelines, containers with Docker, and infrastructure automation fundamentals.</p>
+        <div class="progress"><span style="width:100%"></span></div>
+        <a href="#" class="btn btn-outline">Close</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

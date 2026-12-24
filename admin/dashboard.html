@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Admin Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link active">📊 Dashboard</a>
+        <a href="users.html" class="nav-link">👥 Users</a>
+        <a href="courses.html" class="nav-link">📘 Courses</a>
+        <a href="settings.html" class="nav-link">⚙️ Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div class="between">
+        <div>
+          <h2 class="page-title">Admin Dashboard</h2>
+          <p class="muted">Manage users, courses, and system settings</p>
+        </div>
+        <a href="users.html#add-user" class="btn">👤＋ Add User</a>
+      </div>
+
+      <div class="grid-4">
+        <div class="card card-body"><div class="stat" style="margin-bottom:1rem"><div><p class="small muted">Total Users</p><p class="stat-value">1,245</p></div><div class="icon-box g-blue">👥</div></div><p class="small bold text-success">+12% from last month</p></div>
+        <div class="card card-body"><div class="stat" style="margin-bottom:1rem"><div><p class="small muted">Active Courses</p><p class="stat-value">86</p></div><div class="icon-box g-purple">📘</div></div><p class="small bold text-success">+5% from last month</p></div>
+        <div class="card card-body"><div class="stat" style="margin-bottom:1rem"><div><p class="small muted">Completion Rate</p><p class="stat-value">78%</p></div><div class="icon-box g-green">📈</div></div><p class="small bold text-success">+8% from last month</p></div>
+        <div class="card card-body"><div class="stat" style="margin-bottom:1rem"><div><p class="small muted">System Health</p><p class="stat-value">98%</p></div><div class="icon-box g-orange">🛡️</div></div><p class="small bold text-success">+2% from last month</p></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">User Distribution</h3>
+            <p class="card-desc">Breakdown of users by role</p>
+          </div>
+          <div class="card-body stack">
+            <div><div class="between" style="margin-bottom:.5rem"><span class="bold">Students</span><span class="small muted">1089 users (87.5%)</span></div><div class="progress thick"><span style="width:87.5%;background:#3b82f6"></span></div></div>
+            <div><div class="between" style="margin-bottom:.5rem"><span class="bold">Teachers</span><span class="small muted">134 users (10.8%)</span></div><div class="progress thick"><span style="width:10.8%;background:#22c55e"></span></div></div>
+            <div><div class="between" style="margin-bottom:.5rem"><span class="bold">Admins</span><span class="small muted">21 users (1.7%)</span></div><div class="progress thick"><span style="width:1.7%;background:#a855f7"></span></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">System Activity</h3>
+            <p class="card-desc">Recent system events and updates</p>
+          </div>
+          <div class="card-body stack">
+            <div class="item compact" style="align-items:flex-start;justify-content:flex-start"><div class="dot" style="background:#22c55e"></div><div><p class="bold">New user registration</p><p class="small muted">45 new students joined today</p><p class="tiny muted">2 hours ago</p></div></div>
+            <div class="item compact" style="align-items:flex-start;justify-content:flex-start"><div class="dot" style="background:#3b82f6"></div><div><p class="bold">Course completion</p><p class="small muted">128 courses completed this week</p><p class="tiny muted">5 hours ago</p></div></div>
+            <div class="item compact" style="align-items:flex-start;justify-content:flex-start"><div class="dot" style="background:#a855f7"></div><div><p class="bold">System update</p><p class="small muted">Platform upgraded to v2.1.0</p><p class="tiny muted">1 day ago</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Quick Actions</h3>
+          <p class="card-desc">Common administrative tasks</p>
+        </div>
+        <div class="card-body grid-4">
+          <a href="users.html" class="btn btn-outline action-btn"><span>👥</span><span>Manage Users</span></a>
+          <a href="courses.html" class="btn btn-outline action-btn"><span>📘</span><span>Manage Courses</span></a>
+          <a href="dashboard.html" class="btn btn-outline action-btn"><span>📊</span><span>View Reports</span></a>
+          <a href="settings.html" class="btn btn-outline action-btn"><span>⚙️</span><span>System Settings</span></a>
+        </div>
+      </div>
+    </div></main>
+  </div>
+</body>
+</html>

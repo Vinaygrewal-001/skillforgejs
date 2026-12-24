@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Teacher Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+        <a href="students.html" class="nav-link">👥 Students</a>
+        <a href="content.html" class="nav-link">📄 Manage Content</a>
+        <a href="profile.html" class="nav-link active">👤 Profile</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div>
+        <h2 class="page-title">My Profile</h2>
+        <p class="muted">Manage your account settings</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card card-body stack" style="text-align:center">
+          <div class="avatar xl grad">JT</div>
+          <div><h3 style="font-size:1.25rem">Jane Teacher</h3><p class="small muted">teacher@school.edu</p></div>
+          <div class="row wrap" style="justify-content:center"><span class="badge">Cloud Expert</span><span class="badge">AI Instructor</span></div>
+          <label class="btn btn-block" for="avatar-file">Change Avatar</label>
+          <input type="file" id="avatar-file" accept="image/*" hidden>
+        </div>
+
+        <form class="card span-2" action="#">
+          <div class="card-header">
+            <h3 class="card-title">Personal Information</h3>
+            <p class="card-desc">Update your personal details</p>
+          </div>
+          <div class="card-body stack">
+            <div class="grid-2" style="gap:1rem">
+              <div class="field"><label for="firstName">First Name</label><div class="input-icon"><span>👤</span><input class="input" id="firstName" value="Jane"></div></div>
+              <div class="field"><label for="lastName">Last Name</label><div class="input-icon"><span>👤</span><input class="input" id="lastName" value="Teacher"></div></div>
+            </div>
+            <div class="field"><label for="email">Email</label><div class="input-icon"><span>✉️</span><input class="input" id="email" type="email" value="teacher@school.edu"></div></div>
+            <div class="field"><label for="phone">Phone Number</label><div class="input-icon"><span>📞</span><input class="input" id="phone" type="tel"></div></div>
+            <div class="field"><label for="department">Department</label><div class="input-icon"><span>💼</span><input class="input" id="department" value="Computer Science"></div></div>
+            <div class="field"><label for="bio">Bio</label><textarea class="input" id="bio" placeholder="Tell us about yourself...">Passionate educator specializing in cloud computing and AI technologies.</textarea></div>
+            <div class="row" style="padding-top:1rem"><button type="submit" class="btn">Save Changes</button><button type="reset" class="btn btn-outline">Cancel</button></div>
+          </div>
+        </form>
+      </div>
+    </div></main>
+  </div>
+</body>
+</html>

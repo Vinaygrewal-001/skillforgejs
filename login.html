@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In · SkillForge Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <div class="login-wrap">
+    <div class="blob tl"></div>
+    <div class="blob br"></div>
+    <div class="theme-float">
+      <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+    </div>
+
+    <div class="login-inner">
+      <header>
+        <h1 class="gradient-text">SkillForge Academy</h1>
+        <p class="muted" style="font-size:1.125rem">Empowering IT Skills Development</p>
+      </header>
+
+      <div class="grid-2" style="gap:2rem">
+        <!-- Quick Login: plain links to each dashboard -->
+        <div>
+          <h2 style="font-size:1.5rem;font-weight:600;margin-bottom:1rem">Quick Login</h2>
+          <div class="quick-grid">
+            <a href="superadmin/dashboard.html" class="card quick-card">
+              <div class="icon-box lg g-purple">🛡️</div>
+              <h3>Super Admin</h3>
+              <p class="small muted">Full system access</p>
+            </a>
+            <a href="admin/dashboard.html" class="card quick-card">
+              <div class="icon-box lg g-blue">⚙️</div>
+              <h3>Admin</h3>
+              <p class="small muted">Manage school operations</p>
+            </a>
+            <a href="teacher/dashboard.html" class="card quick-card">
+              <div class="icon-box lg g-green">👤</div>
+              <h3>Teacher</h3>
+              <p class="small muted">Monitor student progress</p>
+            </a>
+            <a href="student/dashboard.html" class="card quick-card">
+              <div class="icon-box lg g-orange">🎓</div>
+              <h3>Student</h3>
+              <p class="small muted">Learn and grow</p>
+            </a>
+          </div>
+        </div>
+
+        <!-- Sign-in form: each role button submits to its own dashboard via formaction -->
+        <div class="card" style="border-width:2px;box-shadow:var(--shadow-xl)">
+          <div class="card-header">
+            <h2 class="card-title" style="font-size:1.5rem">Sign In</h2>
+            <p class="card-desc">Enter your credentials, then choose your role to sign in</p>
+          </div>
+          <div class="card-body">
+            <form action="student/dashboard.html" method="get" class="stack">
+              <div class="field">
+                <label for="email">Email</label>
+                <input class="input" id="email" type="email" placeholder="your.email@example.com" required>
+              </div>
+              <div class="field">
+                <label for="password">Password</label>
+                <input class="input" id="password" type="password" placeholder="••••••••" required>
+              </div>
+              <div class="field">
+                <span class="label">Sign in as</span>
+                <div class="role-grid">
+                  <button type="submit" class="btn btn-outline" formaction="superadmin/dashboard.html">Super Admin</button>
+                  <button type="submit" class="btn btn-outline" formaction="admin/dashboard.html">Admin</button>
+                  <button type="submit" class="btn btn-outline" formaction="teacher/dashboard.html">Teacher</button>
+                  <button type="submit" class="btn btn-outline" formaction="student/dashboard.html">Student</button>
+                </div>
+              </div>
+              <p class="small muted" style="text-align:center">
+                Don't have an account? <a href="#contact" class="bold" style="color:var(--primary)">Contact Admin</a>
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Admin modal (:target) -->
+  <div id="contact" class="modal">
+    <a href="#" class="modal-close" aria-label="Close"></a>
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Contact Admin</h2>
+        <p class="card-desc">Request an account from the school administrator</p>
+      </div>
+      <form class="card-body stack" action="#">
+        <div class="field"><label for="c-name">Full Name</label><input class="input" id="c-name"></div>
+        <div class="field"><label for="c-email">Email</label><input class="input" id="c-email" type="email"></div>
+        <div class="field"><label for="c-msg">Message</label><textarea class="input" id="c-msg"></textarea></div>
+        <div class="row"><button class="btn">Send Request</button><a href="#" class="btn btn-outline">Cancel</a></div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

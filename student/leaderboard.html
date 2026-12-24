@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Student Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+        <a href="courses.html" class="nav-link">📘 My Courses</a>
+        <a href="leaderboard.html" class="nav-link active">🏆 Leaderboard</a>
+        <a href="profile.html" class="nav-link">👤 Profile</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div>
+        <h2 class="page-title">🏆 Leaderboard</h2>
+        <p class="muted">Top performers across the platform</p>
+      </div>
+
+      <!-- Tabs: radio buttons + :checked -->
+      <div class="tabs">
+        <input type="radio" name="period" id="tab-weekly" checked>
+        <input type="radio" name="period" id="tab-monthly">
+        <input type="radio" name="period" id="tab-yearly">
+        <div class="tab-list">
+          <label for="tab-weekly">Weekly</label>
+          <label for="tab-monthly">Monthly</label>
+          <label for="tab-yearly">Yearly</label>
+        </div>
+
+        <section class="tab-panel card">
+          <div class="card-header"><h3 class="card-title">🥇 This Week's Top Performers</h3><p class="card-desc">Updated every Monday</p></div>
+          <div class="card-body stack">
+            <div class="item"><div class="row"><span style="font-size:1.5rem;width:2rem">🥇</span><div><p class="bold">Alice Johnson</p><p class="small muted">2850 points</p></div></div><span class="badge">Top 1</span></div>
+            <div class="item"><div class="row"><span style="font-size:1.5rem;width:2rem">🥈</span><div><p class="bold">Bob Smith</p><p class="small muted">2720 points</p></div></div><span class="badge">Top 2</span></div>
+            <div class="item"><div class="row"><span style="font-size:1.5rem;width:2rem">🥉</span><div><p class="bold">Carol White</p><p class="small muted">2650 points</p></div></div><span class="badge">Top 3</span></div>
+            <div class="item"><div class="row"><span class="muted bold" style="font-size:1.5rem;width:2rem">4</span><div><p class="bold">David Brown</p><p class="small muted">2580 points</p></div></div></div>
+            <div class="item"><div class="row"><span class="muted bold" style="font-size:1.5rem;width:2rem">5</span><div><p class="bold">Emma Davis</p><p class="small muted">2510 points</p></div></div></div>
+          </div>
+        </section>
+
+        <section class="tab-panel card">
+          <div class="card-header"><h3 class="card-title">🏅 This Month's Top Performers</h3><p class="card-desc">Updated on the 1st of each month</p></div>
+          <div class="card-body stack">
+            <div class="item"><div class="row"><span style="font-size:1.5rem;width:2rem">🥇</span><div><p class="bold">Sarah Wilson</p><p class="small muted">11500 points</p></div></div><span class="badge">Top 1</span></div>
+            <div class="item"><div class="row"><span style="font-size:1.5rem;width:2rem">🥈</span><div><p class="bold">Michael Chen</p><p class="small muted">10800 points</p></div></div><span class="badge">Top 2</span></div>
+            <div class="item"><div class="row"><span style="font-size:1.5rem;width:2rem">🥉</span><div><p class="bold">Lisa Anderson</p><p class="small muted">10200 points</p></div></div><span class="badge">Top 3</span></div>
+            <div class="item"><div class="row"><span class="muted bold" style="font-size:1.5rem;width:2rem">4</span><div><p class="bold">James Miller</p><p class="small muted">9850 points</p></div></div></div>
+            <div class="item"><div class="row"><span class="muted bold" style="font-size:1.5rem;width:2rem">5</span><div><p class="bold">Emily Taylor</p><p class="small muted">9600 points</p></div></div></div>
+          </div>
+        </section>
+
+        <section class="tab-panel card">
+          <div class="card-header"><h3 class="card-title">🏆 This Year's Top Performers</h3><p class="card-desc">Updated annually</p></div>
+          <div class="card-body stack">
+            <div class="item"><div class="row"><span style="font-size:1.5rem;width:2rem">🥇</span><div><p class="bold">John Thompson</p><p class="small muted">125000 points</p></div></div><span class="badge">Top 1</span></div>
+            <div class="item"><div class="row"><span style="font-size:1.5rem;width:2rem">🥈</span><div><p class="bold">Maria Garcia</p><p class="small muted">118000 points</p></div></div><span class="badge">Top 2</span></div>
+            <div class="item"><div class="row"><span style="font-size:1.5rem;width:2rem">🥉</span><div><p class="bold">Robert Lee</p><p class="small muted">112000 points</p></div></div><span class="badge">Top 3</span></div>
+            <div class="item"><div class="row"><span class="muted bold" style="font-size:1.5rem;width:2rem">4</span><div><p class="bold">Jennifer Martin</p><p class="small muted">105000 points</p></div></div></div>
+            <div class="item"><div class="row"><span class="muted bold" style="font-size:1.5rem;width:2rem">5</span><div><p class="bold">William Harris</p><p class="small muted">98000 points</p></div></div></div>
+          </div>
+        </section>
+      </div>
+    </div></main>
+  </div>
+</body>
+</html>

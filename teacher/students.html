@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Students · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Teacher Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+        <a href="students.html" class="nav-link active">👥 Students</a>
+        <a href="content.html" class="nav-link">📄 Manage Content</a>
+        <a href="profile.html" class="nav-link">👤 Profile</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div class="between">
+        <div>
+          <h2 class="page-title">Students</h2>
+          <p class="muted">View and manage student progress</p>
+        </div>
+        <a href="#add-student" class="btn">Add Student</a>
+      </div>
+
+      <div class="card">
+        <div class="card-header between">
+          <div>
+            <h3 class="card-title">All Students</h3>
+            <p class="card-desc">Track student performance and progress</p>
+          </div>
+          <form class="input-icon search" action="#"><span>🔍</span><input class="input" type="search" placeholder="Search students..."></form>
+        </div>
+        <div class="card-body stack">
+          <div class="item">
+            <div class="row"><div class="avatar">AJ</div><div><p class="bold">Alice Johnson</p><p class="small muted">alice@school.edu</p></div></div>
+            <div class="row wrap" style="gap:1.5rem">
+              <div class="stat-col"><p class="small muted">Domain</p><span class="badge badge-outline">Cloud Computing</span></div>
+              <div class="stat-col"><p class="small muted">Progress</p><p class="bold">85%</p></div>
+              <div class="stat-col"><p class="small muted">Courses</p><p class="bold">3</p></div>
+              <div class="row"><a href="#" class="btn btn-outline btn-sm">👁 View</a><a href="#" class="btn btn-outline btn-sm">📈 Report</a></div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="row"><div class="avatar">BS</div><div><p class="bold">Bob Smith</p><p class="small muted">bob@school.edu</p></div></div>
+            <div class="row wrap" style="gap:1.5rem">
+              <div class="stat-col"><p class="small muted">Domain</p><span class="badge badge-outline">AI &amp; ML</span></div>
+              <div class="stat-col"><p class="small muted">Progress</p><p class="bold">72%</p></div>
+              <div class="stat-col"><p class="small muted">Courses</p><p class="bold">2</p></div>
+              <div class="row"><a href="#" class="btn btn-outline btn-sm">👁 View</a><a href="#" class="btn btn-outline btn-sm">📈 Report</a></div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="row"><div class="avatar">CW</div><div><p class="bold">Carol White</p><p class="small muted">carol@school.edu</p></div></div>
+            <div class="row wrap" style="gap:1.5rem">
+              <div class="stat-col"><p class="small muted">Domain</p><span class="badge badge-outline">Full Stack</span></div>
+              <div class="stat-col"><p class="small muted">Progress</p><p class="bold">95%</p></div>
+              <div class="stat-col"><p class="small muted">Courses</p><p class="bold">4</p></div>
+              <div class="row"><a href="#" class="btn btn-outline btn-sm">👁 View</a><a href="#" class="btn btn-outline btn-sm">📈 Report</a></div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="row"><div class="avatar">DB</div><div><p class="bold">David Brown</p><p class="small muted">david@school.edu</p></div></div>
+            <div class="row wrap" style="gap:1.5rem">
+              <div class="stat-col"><p class="small muted">Domain</p><span class="badge badge-outline">DevOps</span></div>
+              <div class="stat-col"><p class="small muted">Progress</p><p class="bold">60%</p></div>
+              <div class="stat-col"><p class="small muted">Courses</p><p class="bold">2</p></div>
+              <div class="row"><a href="#" class="btn btn-outline btn-sm">👁 View</a><a href="#" class="btn btn-outline btn-sm">📈 Report</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div></main>
+  </div>
+
+  <div id="add-student" class="modal">
+    <a href="#" class="modal-close" aria-label="Close"></a>
+    <div class="card">
+      <div class="card-header"><h2 class="card-title">Add Student</h2><p class="card-desc">Enroll a new student</p></div>
+      <form class="card-body stack" action="#">
+        <div class="field"><label for="s-name">Full Name</label><input class="input" id="s-name" required></div>
+        <div class="field"><label for="s-email">Email</label><input class="input" id="s-email" type="email" required></div>
+        <div class="field">
+          <label for="s-domain">Domain</label>
+          <select class="input" id="s-domain"><option>Cloud Computing</option><option>AI &amp; ML</option><option>DevOps</option><option>Full Stack</option></select>
+        </div>
+        <div class="row"><button class="btn">Add Student</button><a href="#" class="btn btn-outline">Cancel</a></div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

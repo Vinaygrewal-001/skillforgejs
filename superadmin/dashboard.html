@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Admin Dashboard · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Super Admin Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link active">📊 Dashboard</a>
+        <a href="users.html" class="nav-link">👥 All Users</a>
+        <a href="settings.html" class="nav-link">⚙️ System Settings</a>
+        <a href="logs.html" class="nav-link">📄 Logs</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div class="between">
+        <div>
+          <h2 class="page-title">🛡️ Super Admin Dashboard</h2>
+          <p class="muted">Full system access and control</p>
+        </div>
+        <a href="settings.html" class="btn btn-danger">⚙️ System Settings</a>
+      </div>
+
+      <div class="grid-4">
+        <div class="card card-body stat"><div><p class="small muted">Total Users</p><p class="stat-value">1,245</p></div><div class="icon-box g-blue">👥</div></div>
+        <div class="card card-body stat"><div><p class="small muted">Database Size</p><p class="stat-value">2.4 GB</p></div><div class="icon-box g-purple">🗄️</div></div>
+        <div class="card card-body stat"><div><p class="small muted">Uptime</p><p class="stat-value">99.9%</p></div><div class="icon-box g-green">💓</div></div>
+        <div class="card card-body stat"><div><p class="small muted">API Requests</p><p class="stat-value">1.2M</p></div><div class="icon-box g-orange">🖥️</div></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header"><h3 class="card-title">System Alerts</h3><p class="card-desc">Real-time system notifications</p></div>
+          <div class="card-body stack">
+            <div class="item compact" style="justify-content:flex-start;align-items:flex-start"><span class="text-success">✔</span><div><p class="bold">Backup completed successfully</p><p class="tiny muted">10 minutes ago</p></div></div>
+            <div class="item compact" style="justify-content:flex-start;align-items:flex-start"><span class="text-warning">⚠</span><div><p class="bold">High memory usage detected</p><p class="tiny muted">1 hour ago</p></div></div>
+            <div class="item compact" style="justify-content:flex-start;align-items:flex-start"><span class="text-info">ℹ</span><div><p class="bold">System update available</p><p class="tiny muted">2 hours ago</p></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><h3 class="card-title">System Logs</h3><p class="card-desc">Recent system activities</p></div>
+          <div class="card-body stack">
+            <div class="item compact"><div class="grow"><p class="small bold">User Login</p><p class="tiny muted">admin@school.edu</p></div><div style="text-align:right"><span class="badge">Success</span><p class="tiny muted">2 min ago</p></div></div>
+            <div class="item compact"><div class="grow"><p class="small bold">Database Query</p><p class="tiny muted">System</p></div><div style="text-align:right"><span class="badge">Success</span><p class="tiny muted">5 min ago</p></div></div>
+            <div class="item compact"><div class="grow"><p class="small bold">Configuration Change</p><p class="tiny muted">superadmin@system.com</p></div><div style="text-align:right"><span class="badge">Success</span><p class="tiny muted">15 min ago</p></div></div>
+            <div class="item compact"><div class="grow"><p class="small bold">Failed Login Attempt</p><p class="tiny muted">unknown@email.com</p></div><div style="text-align:right"><span class="badge badge-danger">Failed</span><p class="tiny muted">30 min ago</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header"><h3 class="card-title">System Controls</h3><p class="card-desc">Advanced system management</p></div>
+        <div class="card-body grid-4">
+          <a href="users.html" class="btn btn-outline action-btn"><span>👥</span><span>User Management</span></a>
+          <a href="settings.html" class="btn btn-outline action-btn"><span>🗄️</span><span>Database Admin</span></a>
+          <a href="logs.html" class="btn btn-outline action-btn"><span>📄</span><span>System Logs</span></a>
+          <a href="settings.html" class="btn btn-outline action-btn"><span>⚙️</span><span>Configuration</span></a>
+        </div>
+      </div>
+    </div></main>
+  </div>
+</body>
+</html>

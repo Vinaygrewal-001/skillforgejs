@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard · SkillForge</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div><p class="logo-title">SkillForge Academy</p><p class="tiny muted">Student Portal</p></div>
+      </div>
+      <div class="header-actions">
+        <input type="checkbox" id="theme"><label for="theme" class="theme-btn" title="Toggle theme"></label>
+        <a href="../index.html" class="btn btn-ghost btn-icon" title="Log out">⏻</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link active">📊 Dashboard</a>
+        <a href="courses.html" class="nav-link">📘 My Courses</a>
+        <a href="leaderboard.html" class="nav-link">🏆 Leaderboard</a>
+        <a href="profile.html" class="nav-link">👤 Profile</a>
+      </nav>
+    </aside>
+
+    <main class="main"><div class="main-inner stack-lg">
+      <div>
+        <h2 class="page-title">Welcome Back, Student!</h2>
+        <p class="muted">Continue your learning journey and track your progress</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card card-body stat"><div><p class="small muted">Courses Enrolled</p><p class="stat-value">8</p></div><div class="icon-box g-blue">📘</div></div>
+        <div class="card card-body stat"><div><p class="small muted">Average Progress</p><p class="stat-value">68%</p></div><div class="icon-box g-green">📈</div></div>
+        <div class="card card-body stat"><div><p class="small muted">Tests Passed</p><p class="stat-value">24</p></div><div class="icon-box g-purple">🎯</div></div>
+        <div class="card card-body stat"><div><p class="small muted">Certificates</p><p class="stat-value">3</p></div><div class="icon-box g-orange">🏅</div></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Your Learning Domains</h3>
+            <p class="card-desc">Track your progress across different skill areas</p>
+          </div>
+          <div class="card-body stack">
+            <div>
+              <div class="between" style="margin-bottom:.5rem"><div class="row"><div class="icon-box sm g-blue">☁️</div><span class="bold">Cloud Computing</span></div><span class="small bold">65%</span></div>
+              <div class="progress"><span style="width:65%"></span></div>
+            </div>
+            <div>
+              <div class="between" style="margin-bottom:.5rem"><div class="row"><div class="icon-box sm g-purple">🧠</div><span class="bold">AI &amp; ML</span></div><span class="small bold">45%</span></div>
+              <div class="progress"><span style="width:45%"></span></div>
+            </div>
+            <div>
+              <div class="between" style="margin-bottom:.5rem"><div class="row"><div class="icon-box sm g-green">🧱</div><span class="bold">DevOps</span></div><span class="small bold">30%</span></div>
+              <div class="progress"><span style="width:30%"></span></div>
+            </div>
+            <div>
+              <div class="between" style="margin-bottom:.5rem"><div class="row"><div class="icon-box sm g-orange">💻</div><span class="bold">Full Stack</span></div><span class="small bold">80%</span></div>
+              <div class="progress"><span style="width:80%"></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Recent Courses</h3>
+            <p class="card-desc">Your latest learning activities</p>
+          </div>
+          <div class="card-body stack">
+            <a href="courses.html" class="item">
+              <div class="grow"><p class="bold">AWS Fundamentals</p><div class="row"><div class="progress grow"><span style="width:85%"></span></div><span class="small bold">85%</span></div></div>
+              <span class="badge badge-secondary">In Progress</span>
+            </a>
+            <a href="courses.html" class="item">
+              <div class="grow"><p class="bold">Machine Learning Basics</p><div class="row"><div class="progress grow"><span style="width:60%"></span></div><span class="small bold">60%</span></div></div>
+              <span class="badge badge-secondary">In Progress</span>
+            </a>
+            <a href="courses.html" class="item">
+              <div class="grow"><p class="bold">Docker Essentials</p><div class="row"><div class="progress grow"><span style="width:100%"></span></div><span class="small bold">100%</span></div></div>
+              <span class="badge">Completed</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Quick Actions</h3>
+          <p class="card-desc">Continue your learning journey</p>
+        </div>
+        <div class="card-body grid-3" style="gap:1rem">
+          <a href="courses.html" class="btn btn-outline action-btn"><span>📘</span><span>Browse Courses</span></a>
+          <a href="courses.html" class="btn btn-outline action-btn"><span>🎯</span><span>Take a Test</span></a>
+          <a href="leaderboard.html" class="btn btn-outline action-btn"><span>📈</span><span>View Progress</span></a>
+        </div>
+      </div>
+    </div></main>
+  </div>
+</body>
+</html>
